@@ -1,5 +1,5 @@
 {% set name = "types-psycopg2" %}
-{% set version = "2.9.21.20261205" %}
+{% set version = "2.9.21.20261206" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: dddb751fe87d66831ff1b78045c1c0c53b6a8b8f9334b3951b1ab92a03c59b0d
+  sha256: 3e15a99387f71d395cb2b8b60022a403b4d7e077448ee3250ccfb38279f0ecf3
 
 build:
   noarch: python
